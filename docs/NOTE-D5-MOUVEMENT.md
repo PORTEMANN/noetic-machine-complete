@@ -68,3 +68,50 @@ corpus : *chaque déformation tuée est une méthode révisée, pas un cercueil.
 
 *Révision uniquement par note datée. Données : invariants complets UCLA
 (déjà publiés), graine 20261028.*
+
+---
+
+## 5. Passe 2 (gelée exécutée le 13/11) — le scrubbing tue la résurrection
+
+**Protocole** : réplication verbatim de la passe 1 sur `invariants_scrub.csv`
+(107 sujets scrubés, censure des volumes FD > 0,5 mm *avant* corrélation) —
+appariement exact FD (glouton 1:1, caliper 0,05) → 36 paires, FD moyens
+0,167 (SZ) / 0,180 (CTRL) ; Z apparié + nul sign-flip N = 10 000,
+graine 20261028. Script `analyse_d5_passe2.py`, empreinte au JSON.
+
+**Résultat — un nul complet :**
+
+| Invariant | Z (passe 1 → brute) | p | Z (passe 2 → scrubée) | p |
+|---|---|---|---|---|
+| Γ | +2,92 | 0,0022 | +1,31 | 0,2008 |
+| S_ent | +2,32 | 0,0214 | +0,74 | 0,4779 |
+| d_eff | +2,71 | 0,0069 | +0,97 | 0,3509 |
+| C_26 | **−3,46** | **0,0004** | **−1,29** | **0,2051** |
+| M_34 | +0,17 | 0,87 | −0,40 | 0,6861 |
+
+**Le Simpson s'effondre aussi** : seul ρ(FD, C_26) = +0,38 (p = 0,002)
+côté CTRL survit — structure différente de celle de la passe 1. Deux sujets
+scrub_excessifs (sub-50004 à 74 %, sub-50029) inclus et signalés.
+
+**Révision datée du verdict du 02/11.** Le CSp « ressuscité » reposait sur
+l'appariement exact *appliqué aux séries brutes* : le signal était porté par
+la contamination motionnelle résiduelle dans l'étape de corrélation. Le
+scrubbing — la censure avant corrélation, contrôle déclaré le 01/11 comme
+« la version forte » — le dissout entièrement. **Verdict révisé : l'axe SZ
+UCLA est nul sous le contrôle fort. Cinquième nul consécutif, et désormais
+sous la hiérarchie de contrôle la plus complète disponible.**
+
+Hiérarchie complète, pour la postérité : régression poolée (nul, 01/11) →
+appariement exact sur séries brutes (CSp, 02/11) → **appariement exact sur
+séries scrubées (nul, 13/11)**. Le signal intermédiaire était réel mais
+d'origine motionnelle ; la méthode forte le nomme.
+
+**Leçon gravée (seconde) :** un contrôle intermédiaire peut ressusciter un
+signal que le contrôle fort tue — *l'ordre des contrôles fait partie du
+protocole, et le plus fort a le dernier mot.* La corrélation sur séries
+brutes, même appariées, laisse passer ce que la censure bloque ; dès lors,
+tout verdict motionnel doit annoncer s'il est pré- ou post-scrubbing.
+
+**Reste à D5** : appariement étendu (127 contrôles complets), vérité plantée
+de l'appariement (règle 1.2 style), réplication COBRE (l'arbitre extérieur —
+FD-apparié, **post-scrubbing désormais obligatoire**).
